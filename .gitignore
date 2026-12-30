@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service_account*.json
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv*/
+.pytest_cache/
+
+# Editors, OS, assistants
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Logs
+*.log
+
+# Arduino
+build/
+secrets.h
+arduino_secrets.h
